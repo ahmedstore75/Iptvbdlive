@@ -1998,9 +1998,6 @@ https://iptvlive-beta.vercel.app/rt-espa-ol/index.m3u8
 #EXTINF:-1 tvg-name="RTVE 24H" tvg-logo="https://i.imgur.com/WTDKOoM.png" group-title="News (ES)",RTVE 24H
 https://iptvlive-beta.vercel.app/rtve-24h/index.m3u8
 
-#EXTINF:-1 tvg-id="tapmad-20713" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979320121020x576.jpg" group-title="Cricket", Australia vs New Zealand - 3rd Test - New Zealand Tour of Australia 2026/27
-https://iptvlive-beta.vercel.app/australia-vs-new-zealand-3rd-test-new-zealand-tour-of-australia-2026-27/index.m3u8
-
 #EXTINF:-1 tvg-id="btv" tvg-name="BTV" tvg-logo="http://198.195.239.50/img/channels/BTV.HD.png", BTV
 https://iptvlive-beta.vercel.app/btv-1/index.m3u8
 
